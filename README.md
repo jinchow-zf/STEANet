@@ -54,6 +54,16 @@ bash tools/dist_test.sh <PATH/TO/CONFIG> <CHECKPOINT_FILE> <NUM_GPU> --eval top_
 We now provide the model weights for VideoEmotion-8 and Ekman-6 datasets in the following [link](https://pan.baidu.com/s/1X1ssWW4PGU3LJFwIw6LsjQ?pwd=GNNU).
 
 
-Cheerfully, our work is under review. If you are interested in our work, please email to [jinchow21@sina.com](jinchow21@sina.com).
+Please email to [jinchow21@sina.com](jinchow21@sina.com) if you are interested in our work. We would be fairly pleased if you find the code useful and cite the following paper.
+```shell
+@article{ZHOU2027104660,
+title = {STEANet: Efficiently learning spatio-temporal affective representations from videos},
+journal = {Artificial Intelligence},
+volume = {362},
+pages = {104660},
+year = {2027},
+author = {Jin Zhou and Yun Yi and Hanli Wang and Tinghua Wang and Wenyu Hu and Pengjie Tang}
+}
+```
 
 
